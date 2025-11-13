@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+
+# Logs
+*.log
+
+# DuckDB files and large DB artifacts
+*.duckdb
+*.duckdb.wal
+
+# Data files (optional - uncomment if you don't want to commit raw data)
+# data/
+
+# IDEs
+.vscode/
+
+# Model artifacts
+models/
